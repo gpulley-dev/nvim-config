@@ -1,0 +1,25 @@
+tt.*
+.tests
+doc/tags
+debug
+.repro
+foo.*
+*.log
+dat
+
+# Neovim cache & state
+.netrwhist
+shada/
+swap/
+undo/
+backup/
+
+# Plugin managers (keep lockfiles, not plugins)
+pack/
+site/
+
+# Lazy.nvim
+lazy-lock.json
+
+# OS junk
+.DS_Store
