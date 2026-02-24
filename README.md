@@ -5,7 +5,6 @@ Personal Neovim setup using Lua.
 ## Requirements
 - Neovim >= 0.9
 - Git
-- Nerd Font
 
 ## Installation
 ```bash
