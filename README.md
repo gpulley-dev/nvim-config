@@ -1,4 +1,12 @@
-# 💤 LazyVim
+# Neovim Configuration
 
-A starter template for [LazyVim](https://github.com/LazyVim/LazyVim).
-Refer to the [documentation](https://lazyvim.github.io/installation) to get started.
+Personal Neovim setup using Lua.
+
+## Requirements
+- Neovim >= 0.9
+- Git
+- Nerd Font
+
+## Installation
+```bash
+git clone https://github.com/YOUR_USERNAME/neovim-config ~/.config/nvim
